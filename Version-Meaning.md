@@ -1,6 +1,6 @@
 # 1.X. X is Unlicensed
+Pretty basic program, w/o docs
 * Console Interaction
 * Complete Terminal Interaction (Execute switches) v1.5
-
-This means that I want it to be able to do something like `python FileMaker.py -S {1,0,3,4} $filename$`. 
-
+# 2.X X is GPL 3
+* Enhanced Editor
